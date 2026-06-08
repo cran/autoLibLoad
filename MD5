@@ -1,0 +1,12 @@
+4bf586a94a9da288c3fa59244267b41a *DESCRIPTION
+cc3000803b61b64d3f1fc9e1741a743a *NAMESPACE
+e9d31d5731a968e1e5079e2891804735 *R/autoLibLoad.R
+f557e93e7c5a6b96fbadca7c782fbe70 *build/vignette.rds
+b3e504b2d7fa88695f9e9d8978a87e41 *inst/doc/autoLibLoad.Rmd
+adedb52ef54eefafc9a751748fb701c0 *inst/doc/autoLibLoad.html
+15079ed835f874574321556358652c4b *man/autoLibLoad.Rd
+7a9b63474519c4e39d66bcaec906bb4a *man/getSysLib.Rd
+eb5f4ae721a2eda539682379f3caa9ab *man/is_package_on_cran2.Rd
+6839cd526a77201fbeb23ab67a9770bb *man/loadPacks.Rd
+f7c9cc14be6f8acb57d4f9be7346a52f *man/packagesInDir.Rd
+b3e504b2d7fa88695f9e9d8978a87e41 *vignettes/autoLibLoad.Rmd
